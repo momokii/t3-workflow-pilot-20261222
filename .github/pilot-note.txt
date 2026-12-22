@@ -1,0 +1,1 @@
+Synthetic protected-path change for T-0008 high-risk auto-merge skip proof.
